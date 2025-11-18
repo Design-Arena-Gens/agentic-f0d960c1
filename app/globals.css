@@ -1,0 +1,141 @@
+:root {
+  color-scheme: light;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  line-height: 1.5;
+  background: #f7f7f9;
+  color: #101828;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem 4rem;
+  max-width: 960px;
+  background: linear-gradient(180deg, #ffffff 0%, #f3f4f6 100%);
+  min-height: 100vh;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  font-weight: 700;
+}
+
+a {
+  color: inherit;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-bottom: 1px solid #d0d5dd;
+  padding-bottom: 1rem;
+}
+
+.intro {
+  font-size: 1rem;
+  color: #475467;
+  max-width: 720px;
+}
+
+.calendar {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.day-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 1.5rem;
+  border: 1px solid #e4e7ec;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+  display: grid;
+  gap: 1rem;
+}
+
+.day-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.channel {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.channel-title {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #475467;
+}
+
+.post-copy {
+  background: #f9fafb;
+  border: 1px solid #e4e7ec;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  font-size: 0.96rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.asset-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #475467;
+}
+
+.badge {
+  background: #eef2ff;
+  color: #3538cd;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid #c7d2fe;
+}
+
+.goal {
+  font-size: 0.9rem;
+  color: #344054;
+}
+
+.footer-note {
+  font-size: 0.9rem;
+  color: #475467;
+  border-top: 1px dashed #d0d5dd;
+  padding-top: 1rem;
+}
+
+@media (min-width: 768px) {
+  .calendar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+  body {
+    padding-top: 3rem;
+  }
+
+  .calendar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
